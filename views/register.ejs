@@ -1,0 +1,144 @@
+<%- include('partials/header') %>
+
+    <main>
+        <section class="login-section">
+            <div class="container">
+                <div class="login-card">
+                    <div class="auth-header">
+                        <h2>Join Hussein Fit</h2>
+                        <p class="auth-subtitle">Start your transformation journey today</p>
+                    </div>
+                    
+                    <div id="errorMessage" class="error-message" style="display: none;"></div>
+                    <div id="successMessage" class="success-message" style="display: none;"></div>
+                    
+                    <form id="registerForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <div class="input-wrapper">
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    placeholder="Enter your full name"
+                                    autocomplete="name"
+                                    required
+                                    minlength="2"
+                                    maxlength="50"
+                                >
+                                <span class="input-icon">👤</span>
+                            </div>
+                            <span class="error-text" id="nameError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <div class="input-wrapper">
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    placeholder="Enter your email"
+                                    autocomplete="email"
+                                    required
+                                >
+                                <span class="input-icon">📧</span>
+                            </div>
+                            <span class="error-text" id="emailError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <div class="input-wrapper">
+                                <input 
+                                    type="password" 
+                                    id="password" 
+                                    name="password" 
+                                    placeholder="Create a strong password"
+                                    autocomplete="new-password"
+                                    required
+                                    minlength="6"
+                                >
+                                <span class="input-icon">🔒</span>
+                                <button type="button" class="password-toggle" id="passwordToggle" aria-label="Toggle password visibility">
+                                    👁️
+                                </button>
+                            </div>
+                            
+                            <!-- Password Strength Meter -->
+                            <div class="password-strength" id="passwordStrength" style="display: none;">
+                                <div class="strength-bar">
+                                    <div class="strength-fill" id="strengthFill"></div>
+                                </div>
+                                <div class="strength-text" id="strengthText"></div>
+                                <ul class="password-requirements" id="passwordRequirements">
+                                    <li id="req-length">At least 6 characters</li>
+                                    <li id="req-uppercase">One uppercase letter</li>
+                                    <li id="req-lowercase">One lowercase letter</li>
+                                    <li id="req-number">One number</li>
+                                </ul>
+                            </div>
+                            <span class="error-text" id="passwordError"></span>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="age">Age (Optional)</label>
+                                <div class="input-wrapper">
+                                    <input 
+                                        type="number" 
+                                        id="age" 
+                                        name="age" 
+                                        placeholder="Age"
+                                        min="1" 
+                                        max="120"
+                                    >
+                                    <span class="input-icon">🎂</span>
+                                </div>
+                                <span class="error-text" id="ageError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="fitnessGoals">Fitness Goal</label>
+                                <div class="input-wrapper">
+                                    <select id="fitnessGoals" name="fitnessGoals">
+                                        <option value="">Select a goal</option>
+                                        <option value="weight_loss">Weight Loss</option>
+                                        <option value="muscle_gain">Muscle Gain</option>
+                                        <option value="endurance">Endurance</option>
+                                        <option value="flexibility">Flexibility</option>
+                                        <option value="general_fitness">General Fitness</option>
+                                    </select>
+                                    <span class="input-icon">🎯</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="terms" name="terms" required>
+                                <span>I agree to the <a href="#" class="link">Terms & Conditions</a> and <a href="#" class="link">Privacy Policy</a></span>
+                            </label>
+                            <span class="error-text" id="termsError"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full" id="registerBtn">
+                            <span class="btn-text">Create Account</span>
+                            <span class="btn-loader" style="display: none;">⏳</span>
+                        </button>
+                    </form>
+                    
+                    <div class="auth-divider">
+                        <span>OR</span>
+                    </div>
+                    
+                    <p class="register-link">
+                        Already have an account? <a href="/login">Sign in here</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<%- include('partials/footer') %>
+<script src="/js/auth.js"></script>

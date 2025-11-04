@@ -1,0 +1,23 @@
+<%- include('partials/header') %>
+
+    <main>
+        <section class="plans-section">
+            <div class="container">
+                <h1>Fitness Plans</h1>
+                <div class="plans-filter">
+                    <select id="difficultyFilter">
+                        <option value="">All Difficulties</option>
+                        <option value="beginner">Beginner</option>
+                        <option value="intermediate">Intermediate</option>
+                        <option value="advanced">Advanced</option>
+                    </select>
+                </div>
+                <div class="plans-grid" id="plansGrid">
+                    <!-- Plans will be loaded here via JavaScript -->
+                    <p>Loading plans...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<%- include('partials/footer') %>

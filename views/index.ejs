@@ -1,0 +1,226 @@
+<%- include('partials/header') %>
+
+<main>
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1>Transform Your <span class="highlight">Body</span></h1>
+            <p>Personalized coaching, sustainable nutrition and handcrafted Cream of Rice to fuel your progress.</p>
+            <div class="hero-buttons">
+                <a class="btn btn-primary" href="#contact">Start Your Journey</a>
+                <a class="btn btn-outline" href="#services">View Programs</a>
+            </div>
+        </div>
+    </header>
+
+    <section>
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Clients Transformed</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">5+</div>
+                <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">98%</div>
+                <div class="stat-label">Success Rate</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">10k+</div>
+                <div class="stat-label">Hours Coached</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2 class="section-title">About Your Coach</h2>
+        <p class="section-sub">Science-backed training, real accountability.</p>
+        <div class="about-grid">
+            <div class="coach-photo"></div>
+            <div class="about-text">
+                <h3>Meet Hussein — Your Transformation Partner</h3>
+                <p>I'm Hussein, certified personal trainer and nutrition specialist. I focus on realistic, measurable progress — not quick fixes. My clients get simple programs that fit life and deliver results.</p>
+                <p>Approach: progressive overload + practical nutrition + habit coaching. Whether you're building muscle, losing fat, or recomposing, I design the plan around you.</p>
+                <div class="badges-container">
+                    <span class="badge">🎓 Certified Trainer</span>
+                    <span class="badge">🥗 Nutrition</span>
+                    <span class="badge">🏋️ Strength</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2 class="section-title">Programs & Products</h2>
+        <p class="section-sub">Choose a plan or fuel up with my home-made Cream of Rice.</p>
+        <div class="services-grid">
+            <div class="card">
+                <div style="font-size:2.5rem">📋</div>
+                <h4>Custom Workout Plans</h4>
+                <p>Personalized programs based on your experience, equipment and schedule.</p>
+                <div class="price">$99 <small style="font-size:.85rem;color:var(--light-grey)">/month</small></div>
+                <div style="margin-top:1.2rem"><a class="btn" href="#contact">Get Started</a></div>
+            </div>
+            <div class="card">
+                <div style="font-size:2.5rem">🍽️</div>
+                <h4>Custom Meal Plans</h4>
+                <p>Macro-friendly meal plans with easy recipes — tailored to your preferences.</p>
+                <div class="price">$89 <small style="font-size:.85rem;color:var(--light-grey)">/month</small></div>
+                <div style="margin-top:1.2rem"><a class="btn btn-outline" href="#contact">Learn More</a></div>
+            </div>
+            <div class="card">
+                <div style="font-size:2.5rem">💻</div>
+                <h4>Online Coaching</h4>
+                <p>Full package: training, nutrition, weekly check-ins and form review videos.</p>
+                <div class="price">$149 <small style="font-size:.85rem;color:var(--light-grey)">/month</small></div>
+                <div style="margin-top:1.2rem"><a class="btn" href="#contact">Join Now</a></div>
+            </div>
+            <div class="card">
+                <div style="font-size:2.5rem">📊</div>
+                <h4>Progress Check-Ins</h4>
+                <p>Weekly reviews, micro-adjustments and coaching accountability.</p>
+                <div class="price">$49 <small style="font-size:.85rem;color:var(--light-grey)">/month</small></div>
+                <div style="margin-top:1.2rem"><a class="btn btn-outline" href="#contact">Check Availability</a></div>
+            </div>
+            <div class="card">
+                <div style="font-size:2.5rem">🍚</div>
+                <h4>Cream of Rice</h4>
+                <p>High-quality rice cream, perfect post-workout or as a clean carb option.</p>
+                <div class="price">100 EGP</div>
+                <div style="margin-top:1.2rem"><a class="btn btn-outline" href="https://wa.me/201XXXXXXXXX" target="_blank">Order Now</a></div>
+            </div>
+        </div>
+
+        <!-- BMI Calculator & Progress Tracker -->
+        <div class="bmi-calculator-grid">
+            <div class="card">
+                <h4>BMI Calculator</h4>
+                <div class="bmi-inputs">
+                    <input id="weight" type="number" placeholder="Weight (kg)">
+                    <input id="height" type="number" placeholder="Height (cm)">
+                </div>
+                <button class="btn" onclick="calculateBMI()" style="width:100%;margin-top:1rem">Calculate BMI</button>
+                <div id="bmi-result"></div>
+            </div>
+            <div class="card">
+                <h4>Progress Tracker <small style="color:var(--light-grey);font-size:0.85rem">(coming soon)</small></h4>
+                <p style="color:var(--light-grey);margin-top:0.5rem">Simple tracker & chart will be here — you can connect this to Chart.js later.</p>
+                <div class="progress-placeholder">
+                    <span>📈</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="results">
+        <h2 class="section-title">Client Transformations</h2>
+        <p class="section-sub">Real people, real progress.</p>
+        <div class="results-grid">
+            <div class="card transformation-card">
+                <div class="transformation-images">
+                    <div class="transformation-before">
+                        <span style="position:absolute;bottom:12px;left:12px;background:rgba(0,0,0,0.7);padding:8px 14px;border-radius:8px;font-size:0.85rem;font-weight:700;letter-spacing:1px">BEFORE</span>
+                    </div>
+                    <div class="transformation-after">
+                        <span style="position:absolute;bottom:12px;left:12px;background:rgba(0,0,0,0.7);padding:8px 14px;border-radius:8px;font-size:0.85rem;font-weight:700;letter-spacing:1px">AFTER</span>
+                    </div>
+                </div>
+                <div class="transformation-info">
+                    <strong>John's Transformation</strong>
+                    <p class="transformation-stats"><span class="highlight">-35 lbs</span> | 12 weeks | Fat loss & muscle retention</p>
+                </div>
+            </div>
+            <div class="card transformation-card">
+                <div class="transformation-images">
+                    <div class="transformation-before">
+                        <span style="position:absolute;bottom:12px;left:12px;background:rgba(0,0,0,0.7);padding:8px 14px;border-radius:8px;font-size:0.85rem;font-weight:700;letter-spacing:1px">BEFORE</span>
+                    </div>
+                    <div class="transformation-after">
+                        <span style="position:absolute;bottom:12px;left:12px;background:rgba(0,0,0,0.7);padding:8px 14px;border-radius:8px;font-size:0.85rem;font-weight:700;letter-spacing:1px">AFTER</span>
+                    </div>
+                </div>
+                <div class="transformation-info">
+                    <strong>Sarah's Journey</strong>
+                    <p class="transformation-stats"><span class="highlight">-28 lbs</span> | 16 weeks | Body recomposition</p>
+                </div>
+            </div>
+            <div class="card transformation-card">
+                <div class="transformation-images">
+                    <div class="transformation-before">
+                        <span style="position:absolute;bottom:12px;left:12px;background:rgba(0,0,0,0.7);padding:8px 14px;border-radius:8px;font-size:0.85rem;font-weight:700;letter-spacing:1px">BEFORE</span>
+                    </div>
+                    <div class="transformation-after">
+                        <span style="position:absolute;bottom:12px;left:12px;background:rgba(0,0,0,0.7);padding:8px 14px;border-radius:8px;font-size:0.85rem;font-weight:700;letter-spacing:1px">AFTER</span>
+                    </div>
+                </div>
+                <div class="transformation-info">
+                    <strong>Mike's Progress</strong>
+                    <p class="transformation-stats"><span class="highlight">+18 lbs muscle</span> | 20 weeks | Lean bulk</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Get Started Today</h2>
+        <p class="section-sub">Ready to transform your life?</p>
+        <div class="contact-grid">
+            <form class="card" onsubmit="event.preventDefault(); alert('Thanks! Hussein will contact you soon.');">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="service">Service</label>
+                    <select id="service" required>
+                        <option value="">Select a service</option>
+                        <option>Custom Workout</option>
+                        <option>Meal Plan</option>
+                        <option>Online Coaching</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="4" required></textarea>
+                </div>
+                <div style="margin-top:1.2rem">
+                    <button class="btn" type="submit">Send Message</button>
+                </div>
+            </form>
+            <div class="card">
+                <div class="contact-info-item">
+                    <div class="contact-info-icon">📧</div>
+                    <strong>Email</strong>
+                    <div style="color:var(--light-grey)">hussein@husseinfit.com</div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-info-icon">📱</div>
+                    <strong>Phone</strong>
+                    <div style="color:var(--light-grey)">+1 (555) 123-4567</div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-info-icon">📍</div>
+                    <strong>Location</strong>
+                    <div style="color:var(--light-grey)">New York, NY</div>
+                </div>
+                <div>
+                    <strong>Follow</strong>
+                    <div class="contact-social">
+                        <a class="btn btn-outline" href="https://www.instagram.com/hussien_fit" target="_blank">IG</a>
+                        <a class="btn btn-outline" href="https://www.threads.com/@hussien_fit" target="_blank">TH</a>
+                        <a class="btn btn-outline" href="https://www.youtube.com/@hussienfit" target="_blank">YT</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<a class="whatsapp-fab" href="https://wa.me/201XXXXXXXXX" target="_blank">💬</a>
+
+<%- include('partials/footer') %>

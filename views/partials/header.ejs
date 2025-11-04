@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= typeof title !== 'undefined' ? title : 'Fitness Website' %></title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="/">Hussein Fit</a>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="/" class="active">Welcome</a></li>
+                    <li><a href="#about">Story</a></li>
+                    <li><a href="#services">Programs</a></li>
+                    <li><a href="/plans">Plans</a></li>
+                    <li id="dashboard-nav-item" style="display: none;"><a href="/dashboard">Dashboard</a></li>
+                    <li id="user-nav-item" style="display: none;">
+                        <a href="#" id="user-name-link" style="color: var(--primary-red); font-weight: 800;"></a>
+                    </li>
+                    <li><a href="/login" id="login-link">Login</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
